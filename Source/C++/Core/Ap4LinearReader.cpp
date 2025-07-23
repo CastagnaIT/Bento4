@@ -420,6 +420,10 @@ AP4_LinearReader::AdvanceFragment()
                 delete atom;
             }            
         }
+        else
+        {
+            return result;
+        }
     } while (AP4_SUCCEEDED(result));
         
     return AP4_ERROR_EOS;
